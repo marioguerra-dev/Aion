@@ -1,0 +1,44 @@
+{
+  "greeting": {
+    "morning": "Bom dia, {{name}}.",
+    "afternoon": "Boa tarde, {{name}}.",
+    "evening": "Boa noite, {{name}}."
+  },
+  "stats": {
+    "workoutStreak_one": "Treino: {{count}} dia",
+    "workoutStreak_other": "Treino: {{count}} dias",
+    "points_one": "{{formatted}} ponto",
+    "points_other": "{{formatted}} pontos"
+  },
+  "priorityCard": {
+    "title": "Prioridade de hoje",
+    "dueToday": "Vence hoje"
+  },
+  "timeline": {
+    "title": "Timeline do dia",
+    "kind": {
+      "event": "Compromisso",
+      "task": "Tarefa",
+      "workout": "Treino do dia",
+      "freeTime": "Tempo livre"
+    },
+    "freeTime": {
+      "available": "{{duration}} disponível",
+      "suggestionsTitle": "Sugestões",
+      "inactive_one": "{{count}} dia sem praticar",
+      "inactive_other": "{{count}} dias sem praticar"
+    }
+  },
+  "staleProject": {
+    "title": "Projeto precisando de atenção",
+    "lastActivity": "Última atividade: {{relativeTime}}"
+  },
+  "recommendation": {
+    "title": "Recomendação"
+  },
+  "askAi": {
+    "button": "Perguntar à IA",
+    "placeholder": "O que devo priorizar agora?",
+    "comingSoon": "O assistente chega em uma fase futura."
+  }
+}

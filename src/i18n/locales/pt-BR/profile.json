@@ -1,0 +1,15 @@
+{
+  "title": "Perfil",
+  "settings": {
+    "title": "Configurações"
+  },
+  "language": {
+    "title": "Idioma",
+    "description": "Escolha o idioma da interface do AION.",
+    "system": "Automático — idioma do dispositivo"
+  },
+  "about": {
+    "title": "Sobre",
+    "version": "Versão {{version}}"
+  }
+}

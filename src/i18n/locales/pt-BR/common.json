@@ -1,0 +1,42 @@
+{
+  "appName": "AION",
+  "tagline": "O que importa agora?",
+  "priority": {
+    "critical": "Crítico",
+    "urgent": "Urgente",
+    "important": "Importante",
+    "normal": "Normal",
+    "optional": "Opcional"
+  },
+  "states": {
+    "loading": "Carregando…",
+    "errorTitle": "Algo deu errado",
+    "errorDescription": "Não foi possível carregar as informações.",
+    "retry": "Tentar novamente",
+    "emptyTitle": "Nada por aqui ainda",
+    "emptyDescription": "Quando houver conteúdo, ele aparecerá aqui."
+  },
+  "comingSoon": {
+    "title": "Em construção",
+    "description": "Esta área do AION chega em uma fase futura do roadmap."
+  },
+  "relativeTime": {
+    "justNow": "agora mesmo",
+    "minute_one": "há {{count}} minuto",
+    "minute_other": "há {{count}} minutos",
+    "hour_one": "há {{count}} hora",
+    "hour_other": "há {{count}} horas",
+    "day_one": "há {{count}} dia",
+    "day_other": "há {{count}} dias",
+    "month_one": "há {{count}} mês",
+    "month_other": "há {{count}} meses",
+    "year_one": "há {{count}} ano",
+    "year_other": "há {{count}} anos"
+  },
+  "duration": {
+    "minutes": "{{count}} min",
+    "hours_one": "{{count}} hora",
+    "hours_other": "{{count}} horas",
+    "hoursMinutes": "{{hours}}h{{minutes}}"
+  }
+}

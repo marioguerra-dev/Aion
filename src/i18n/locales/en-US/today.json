@@ -1,0 +1,44 @@
+{
+  "greeting": {
+    "morning": "Good morning, {{name}}.",
+    "afternoon": "Good afternoon, {{name}}.",
+    "evening": "Good evening, {{name}}."
+  },
+  "stats": {
+    "workoutStreak_one": "Workout: {{count}} day",
+    "workoutStreak_other": "Workout: {{count}} days",
+    "points_one": "{{formatted}} point",
+    "points_other": "{{formatted}} points"
+  },
+  "priorityCard": {
+    "title": "Today's priority",
+    "dueToday": "Due today"
+  },
+  "timeline": {
+    "title": "Today's timeline",
+    "kind": {
+      "event": "Event",
+      "task": "Task",
+      "workout": "Workout of the day",
+      "freeTime": "Free time"
+    },
+    "freeTime": {
+      "available": "{{duration}} available",
+      "suggestionsTitle": "Suggestions",
+      "inactive_one": "{{count}} day without practice",
+      "inactive_other": "{{count}} days without practice"
+    }
+  },
+  "staleProject": {
+    "title": "Project needing attention",
+    "lastActivity": "Last activity: {{relativeTime}}"
+  },
+  "recommendation": {
+    "title": "Recommendation"
+  },
+  "askAi": {
+    "button": "Ask the AI",
+    "placeholder": "What should I prioritize now?",
+    "comingSoon": "The assistant arrives in a future phase."
+  }
+}
